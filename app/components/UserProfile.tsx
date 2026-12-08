@@ -1,0 +1,14 @@
+"use client";
+import Image from "next/image";
+
+export const UserProfile = () => (
+    <div className="flex items-center space-x-4 text-sm font-light">
+        <p className="hidden cursor-not-allowed lg:inline">Kids</p>
+        <Image
+            src="/profile.png"
+            alt="profile"
+            width={40}
+            height={40}
+            className="cursor-pointer rounded" />
+    </div>
+);
